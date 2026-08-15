@@ -1,3 +1,5 @@
+
+
 # Overview of Trading Strategies
 
 This document provides an overview of the five trading strategies implemented in the provided Python files. Each strategy is designed for use with the Freqtrade trading bot, and they utilize various technical indicators to make trading decisions. Below is a detailed explanation of each strategy, its purpose, and how it works.
@@ -60,7 +62,7 @@ This strategy is designed to dynamically adjust take-profit and stop-loss levels
   - MACD for trend momentum.
   - EMA for trend confirmation.
 - **Entry Conditions:** 
-  - The strategy enters a trade when the RSI is below 40, the MACD is above its signal line, and the price is above the 200 EMA.
+  - The strategy enters a trade when the RSI is below 40, the MACD is above its signal line (or rising), the price is above the 200 EMA, and the Stochastic RSI is below 20.
 - **Dynamic Stop-Loss:** 
   - The strategy uses a custom stop-loss function that adjusts the stop-loss level based on the current profit. It locks in profits as the trade moves in a favorable direction.
 
